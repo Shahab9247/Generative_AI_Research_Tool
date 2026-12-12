@@ -1,0 +1,15 @@
+# Virtual Environment
+.venv/
+
+# Environment variables
+.env
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# FAISS database
+faiss_store_local.pkl
